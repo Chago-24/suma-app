@@ -1,7 +1,7 @@
 // Suma+ offline support: the app shell and its files are cached so it opens without a connection.
 // Data lives in IndexedDB on the device, not here.
-const CACHE = 'suma-22cc17e6d7';
-const FILES = ["./","./assets/index-CpN9ccl0.js","./assets/claude-CRSnxQPE.js","./assets/node.browser-BW5wtANW.js","./assets/node.browser-q_W8LVDf.js","./assets/pdfText-uQeVINAf.js","./assets/index-COdOCWih.css","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png"];
+const CACHE = 'suma-d2ee7c1120';
+const FILES = ["./","./assets/index-sU64bRka.js","./assets/claude-BYSgzD6v.js","./assets/node.browser-BRf2pXQ0.js","./assets/node.browser-DhDIhAp9.js","./assets/pdfText-uQeVINAf.js","./assets/index-CHIFgqG9.css","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
